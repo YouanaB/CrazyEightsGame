@@ -46,7 +46,3 @@ Alternatively, open `CrazyEightsGame.sln` in Visual Studio and run the project.
 - `GameRulesClass.cs` – game setup, turns, rules, scoring, bot behavior, and save/load operations.
 - `SuitEnum.cs`, `RankEnum.cs`, `ColorEnum.cs` – card-related enumerations.
 - `PlayerScoreStruct.cs` – player score data structure.
-
-## Notes
-
-This repository contains the project source and solution files. Visual Studio caches, build output, local history, saved game data, and the original course testing workbook are intentionally excluded. The game source logic has been preserved; only personal identifying information was removed from the `Program.cs` header and startup output.
